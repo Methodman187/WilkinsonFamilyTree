@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wilkinson Family Tree</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!--
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║   WILKINSON FAMILY DATA — THIS IS WHERE YOU ADD & EDIT FAMILY INFO   ║
+║                                                                       ║
+║   HOW TO EDIT:                                                        ║
+║   1. Open this file in any text editor (Notepad, TextEdit, etc.)     ║
+║   2. Find the person you want to update below                        ║
+║   3. Change the text between the quote marks " "                     ║
+║   4. Save the file and reopen it in your browser                     ║
+║                                                                       ║
+║   HOW TO ADD A NEW CHILD:                                            ║
+║   Copy one of these lines and paste it inside a kids: [ ] section:  ║
+║   { name: "First Last", born: "DD Mon YYYY", birthPlace: "" },      ║
+║                                                                       ║
+║   HOW TO ADD A GRANDCHILD:                                           ║
+║   Find the parent in the children: [ ] list, then add to kids: [ ]  ║
+║                                                                       ║
+║   DATES: Use any format, e.g. "14 Jun 1988" or "1983" or ""         ║
+║   Leave unknown fields as empty: ""                                  ║
+║   For a deceased person, fill in the died: field                     ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+-->
+
+<script>
+// ═══════════════════════════════════════════════════════════════════
+//  FAMILY DATA — GENERATION VII
+//  Children of John Francis Wilkinson (b. 29 Dec 1926, d. 11 May 1967)
+//  and Helen Mae Koath (b. 06 Sep 1928, d. 30 Apr 2014)
+// ═══════════════════════════════════════════════════════════════════
+const FAMILY = { gen6: [
+
+  // ── BARBARA ─────────────────────────────────────────────────────
+  {
+    id: "barbara",
+    name: "Barbara Ann Wilkinson",
+    born: "25 Apr 1953",
+    birthPlace: "Chicago, IL",
+    died: "",
+    spouses: [
+      {
+        name: "Scott Donald Glover",
+        born: "05 Dec 1948",
+        birthPlace: "Oak Park, IL",
+        married: "09 Nov 1980",
+        marriedPlace: "St. Domitilla, Hillside, IL",
+        died: ""
+      }
+    ],
+    children: [
+      { name: "Garrett Hart Glover",  born: "18 Nov 1989", spouse: "", kids: [] },
+      { name: "Sarah Joy Glover",     born: "23 Aug 1991", spouse: "", kids: [] }
+    ]
+  },
+
+  // ── MARILYN ─────────────────────────────────────────────────────
+  {
+    id: "marilyn",
+    name: "Marilyn Marie Wilkinson",
+    born: "02 Apr 1954",
+    birthPlace: "Chicago, IL",
+    died: "",
+    spouses: [
+      {
+        name: "Earl Ritchie",
+        born: "27 Feb 1952",
+        birthPlace: "Fort Campbell, KY",
+        married: "20 Nov 1977",
+        marriedPlace: "St. Domitilla, Hillside, IL",
+        died: "05 Sep 2020",
+        deathPlace: "Chicago, IL"
+      },
+      {
+        name: "Garry Tinnell",
+        born: "",
+        married: "05 Sep 2008",
+        marriedPlace: ""
+      }
+    ],
+    children: [
+      {
+        name: "Scott Alan Ritchie",
+        born: "08 Jan 1979",
+        spouse: "Lisa Hronek",
+        kids: [
+          { name: "Helen Ritchie",      born: "02 Dec 2017" },
+          { name: "Dunkin Ritchie",     born: "05 May 2020" },
+          { name: "Joshua Ritchie",     born: "22 May 2010" },
+          { name: "Charolette Ritchie", born: "03 Mar 2012",
+            spouseNote: "m. Kristen Nicole Bambule, 29 Oct 2005, St. Raphael Catholic Church, Naperville, IL" }
+        ]
+      },
+      {
+        name: "Lauren Nicole Ritchie",
+        born: "04 Feb 1982",
+        spouse: "Matthew Kerr (b. 29 May 1983)",
+        kids: [
+          { name: "Sophia Marie Kerr", born: "10 Aug 2020" },
+          { name: "James Kerr",        born: "16 Nov 2022" }
+        ]
+      },
+      {
+        name: "Kelly Ann Ritchie",
+        born: "04 Aug 1984",
+        spouse: "Dominic Adolfo (b. 18 Oct 1982, m. 2016 in Indiana)",
+        kids: [
+          { name: "Alivia (Liv) Adolfo",      born: "19 Jun 2010" },
+          { name: "Natale Leonardo Adolfo",   born: "02 Aug 2016" },
+          { name: "Samuel Joseph Adolfo",     born: "24 Jul 2018" },
+          { name: "Eve Corinne Adolfo",       born: "26 Jul 2020" }
+        ]
+      }
+    ]
+  },
+
+  // ── SALLY ───────────────────────────────────────────────────────
+  {
+    id: "sally",
+    name: "Sally Ann Wilkinson",
+    born: "18 Apr 1956",
+    birthPlace: "Chicago, IL",
+    died: "",
+    spouses: [
+      {
+        name: "Edward Alexander Dziedzic",
+        born: "10 Aug 1955",
+        birthPlace: "Chicago, IL",
+        married: "12 Aug 1983",
+        marriedPlace: "Maries of Woodridge, Woodridge, IL"
+      }
+    ],
+    children: [
+      {
+        name: "Nicole Marie Dziedzic",
+        born: "22 Jan 1988",
+        spouse: "Justin Montgomery (b. 27 Apr 1989, m. 31 Mar 2021, Ouray, Colorado)",
+        kids: [
+          { name: "Daphne Montgomery", born: "27 Jan 2022" },
+          { name: "Miles Montgomery",  born: "13 Nov 2023" }
+        ]
+      },
+      {
+        name: "Angelica Michelle Dziedzic",
+        born: "18 May 1995",
+        died: "05 Sep 2019",
+        spouse: "Jason Thomas Coe (b. 25 Jul 1985 in Ohio, m. 04 Nov 2017 in Las Vegas, NV)",
+        kids: []
+      },
+      {
+        name: "Thomas Jonathan Dziedzic",
+        born: "11 Jun 1996",
+        spouse: "",
+        kids: []
+      }
+    ]
+  },
+
+  // ── JOHN JOSEPH ─────────────────────────────────────────────────
+  {
+    id: "john-joseph",
+    name: "John Joseph Wilkinson",
+    born: "23 Dec 1959",
+    birthPlace: "Chicago, IL",
+    died: "",
+    spouses: [
+      {
+        name: "Lisa Maria Lamantia",
+        born: "02 Jun 1967",
+        birthPlace: "Staten Island, NY",
+        married: "06 Nov 1988",
+        marriedPlace: "Sacred Heart, Dover, NJ"
+      }
+    ],
+    children: [
+      {
+        name: "Bryan Michael Wilkinson",
+        born: "26 Sep 1990",
+        birthPlace: "New Jersey",
+        spouse: "Lori Craig (b. 19 Nov 1981, m. 06 Sep 2018 in Texas)",
+        kids: [
+          { name: "Virginia Mae Wilkinson", born: "02 Feb 2018", birthPlace: "Texas" },
+          { name: "Samuel James Wilkinson", born: "02 Mar 2020", birthPlace: "New Jersey" }
+        ]
+      },
+      {
+        name: "Christopher John Wilkinson",
+        born: "30 Jun 1993",
+        birthPlace: "Elmhurst, IL",
+        spouse: "",
+        kids: []
+      },
+      {
+        name: "Casey Lauren Wilkinson",
+        born: "18 Feb 1997",
+        birthPlace: "New Jersey",
+        spouse: "Dean Burlew (b. 26 Jun 1996, m. 08 Jul 2022)",
+        kids: []
+      }
+    ]
+  },
+
+  // ── TIMOTHY ─────────────────────────────────────────────────────
+  {
+    id: "timothy",
+    name: "Timothy Edward Wilkinson",
+    born: "08 Jan 1960",
+    birthPlace: "Chicago, IL",
+    died: "",
+    spouses: [
+      {
+        name: "Sue Jean Gratien",
+        born: "15 Jul 1962",
+        birthPlace: "Syracuse, NY",
+        married: "12 May 1989",
+        marriedPlace: "Franklin Park, IL"
+      }
+    ],
+    children: [
+      {
+        name: "William Henry Schultz II",
+        born: "15 Oct 1980",
+        spouse: "",
+        kids: []
+      },
+      {
+        name: "Laura Anne Schultz",
+        born: "22 May 1982",
+        spouse: "Andrew Wagner",
+        kids: [
+          { name: "Mason Van Tholen", born: "22 Jul 2007" },
+          { name: "Colin Van Tholen", born: "03 Dec 2008" },
+          { name: "Cody Van Tholen",  born: "",
+            spouseNote: "m. Nic Van Tholen" }
+        ]
+      },
+      {
+        name: "Abigail Marie Wilkinson",
+        born: "06 Dec 1983",
+        spouse: "",
+        kids: []
+      },
+      {
+        name: "Ashley Suzanne Wilkinson",
+        born: "14 Jun 1989",
+        spouse: "Carlos A. Garcia (b. 21 Jul 1989, m. 14 Mar 2014)",
+        kids: [
+          { name: "Wyatt Garcia",          born: "28 Dec 2011" },
+          { name: "Elijah Garcia",         born: "01 Jun 2013" },
+          { name: "Zayden Garcia",         born: "15 Aug 2014" },
+          { name: "Ariella Garcia",        born: "25 Jul 2016" },
+          { name: "Sebastian Grey Garcia", born: "08 May 2018" },
+          { name: "Ruby Rain Garcia",      born: "27 Sep 2019" },
+          { name: "Callum Timothy Garcia", born: "19 Aug 2022" },
+          { name: "Everly Mae Garcia",     born: "14 Apr 2024" }
+        ]
+      },
+      {
+        name: "Katherine Elizabeth Wilkinson",
+        born: "11 Apr 1991",
+        spouse: "Frank Curtis Pykor (b. 16 Jun 1994)",
+        kids: []
+      }
+    ]
+  },
+
+  // ── KATHRYN ─────────────────────────────────────────────────────
+  {
+    id: "kathryn",
+    name: "Kathryn Mary Wilkinson",
+    born: "08 Jan 1961",
+    birthPlace: "Chicago, IL",
+    died: "",
+    spouses: [],
+    children: []
+    // Add Kathryn's family here when details are available
+  },
+
+  // ── PATRICK RAYMOND ─────────────────────────────────────────────
+  {
+    id: "patrick-r",
+    name: "Patrick Raymond Wilkinson",
+    born: "09 Nov 1962",
+    birthPlace: "Chicago, IL",
+    died: "",
+    spouses: [
+      {
+        name: "Kayann Kouba",
+        born: "17 Oct 1964",
+        married: "10 Sep 1990",
+        marriedPlace: "Justice of the Peace, Illinois"
+      },
+      {
+        name: "Belinda Lee Bouma",
+        born: "21 May 1963",
+        married: "16 Jan 1983",
+        marriedPlace: "Immanuel Lutheran Church, Downers Grove, IL"
+      }
+    ],
+    children: [
+      {
+        name: "John Patrick Wilkinson",
+        born: "04 Jun 1983",
+        spouse: "Amanda (b. 14 Jun 1988, m. 27 Apr 2019 in Colorado)",
+        kids: [
+          { name: "Jasmine Marie Wilkinson",   born: "16 Feb 2004" },
+          { name: "Mia Rose Wilkinson",        born: "04 May 2007" },
+          { name: "Madelynn Parker Wilkinson", born: "26 Oct 2018" },
+          { name: "Ariah Wilkinson",           born: "",
+            spouseNote: "m. Vicky Ornelas" }
+        ]
+      }
+    ]
+  }
+
+]}; // end FAMILY
+</script>
+
+<style>
+:root {
+  --bg:         #d4c5a0;
+  --paper:      #fdf8ee;
+  --paper-alt:  #f4ecd8;
+  --ink:        #180f02;
+  --ink-mid:    #382508;
+  --ink-faded:  #6b5220;
+  --ink-ghost:  #9e8045;
+  --rust:       #8c2400;
+  --rust-mid:   #b03500;
+  --rust-lt:    #d45520;
+  --forest:     #1a5c22;
+  --forest-lt:  #267830;
+  --gold:       #c47800;
+  --gold-lt:    #e09600;
+  --gold-bg:    #fff7d8;
+  --teal:       #156070;
+  --teal-bg:    #e4f4f8;
+  --border:     #b89040;
+  --border-lt:  #d4b460;
+  --line:       #b89040;
+  --illinois:   #52207a;
+  --maine-c:    #8c3010;
+  --wisc-c:     #7a5600;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body {
+  background: var(--bg);
+  background-image: repeating-linear-gradient(
+    0deg, transparent, transparent 32px,
+    rgba(100,75,20,0.08) 32px, rgba(100,75,20,0.08) 33px
+  );
+  font-family: 'EB Garamond', Georgia, serif;
+  color: var(--ink);
+  min-height: 100vh;
+  padding: 2rem 1rem 5rem;
+  font-size: 17px;
+}
+
+/* ── HEADER ── */
+header {
+  text-align:center; max-width:700px; margin:0 auto 2rem;
+  padding:2.5rem 2.5rem 2rem; background:var(--paper);
+  border:2px solid var(--border); border-top:6px solid var(--rust);
+  position:relative;
+}
+.corner { position:absolute; font-size:1.4rem; color:var(--gold); }
+.corner.tl { top:.6rem; left:.9rem; } .corner.tr { top:.6rem; right:.9rem; }
+.corner.bl { bottom:.6rem; left:.9rem; } .corner.br { bottom:.6rem; right:.9rem; }
+header .eyebrow { font-size:.78rem; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-ghost); }
+header h1 { font-family:'Playfair Display',serif; font-size:2.9rem; font-weight:700; color:var(--ink); line-height:1.1; margin:.3rem 0 .1rem; }
+header .subtitle { font-style:italic; font-size:1.1rem; color:var(--ink-faded); }
+header .ornament { display:block; color:var(--gold); font-size:1.3rem; letter-spacing:.7rem; margin:.8rem 0; }
+header .source-note { font-size:.8rem; color:var(--ink-ghost); margin-top:.6rem; line-height:1.6; }
+header .source-note a { color:var(--rust-mid); }
+
+/* ── HOW-TO BANNER ── */
+.how-to {
+  max-width:700px; margin:0 auto 2.5rem;
+  background:rgba(196,120,0,0.13); border:1.5px solid var(--gold);
+  padding:.85rem 1.2rem; font-size:.9rem; color:var(--ink-mid);
+  text-align:center; line-height:1.6;
+}
+.how-to strong { color:var(--rust); }
+
+/* ── SPINE ── */
+.spine { max-width:700px; margin:0 auto; position:relative; }
+.spine::before {
+  content:''; position:absolute; left:50%; top:0; bottom:0;
+  width:2px; background:var(--line);
+  transform:translateX(-50%); z-index:0;
+}
+
+/* ── GENERATION BLOCK ── */
+.gen-block {
+  position:relative; z-index:1;
+  display:flex; flex-direction:column; align-items:center;
+}
+.gen-label {
+  font-family:'Playfair Display',serif; font-style:italic;
+  font-size:.78rem; color:var(--ink-ghost); letter-spacing:.1em;
+  text-align:center; margin-bottom:.5rem;
+  background:var(--bg); padding:0 .7rem;
+  position:relative; z-index:2;
+}
+
+/* ── COUPLE ── */
+.couple { display:flex; align-items:stretch; position:relative; z-index:2; }
+.m-join {
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  padding:0 .45rem; min-width:40px;
+  font-size:.73rem; color:var(--ink-ghost);
+  font-style:italic; line-height:1.5; text-align:center;
+}
+.m-join .sym { font-size:1.2rem; color:var(--gold-lt); display:block; }
+
+/* ── PERSON CARD ── */
+.card {
+  background:var(--paper); border:2px solid var(--border);
+  padding:.8rem 1rem .75rem;
+  min-width:205px; max-width:265px;
+  position:relative; z-index:2;
+  transition:background .15s, border-color .15s;
+}
+.card:hover { background:#fff; }
+.card.line { border-left:5px solid var(--rust-mid); }
+.card.root { border-left:5px solid var(--gold); border-top:3px solid var(--gold); background:var(--gold-bg); }
+.card.highlight { border-left:5px solid var(--gold); border-top:3px solid var(--gold); background:var(--gold-bg); }
+.card.spouse { border-left:4px solid var(--forest); background:#f1faf2; }
+.card.clickable { cursor:pointer; }
+.card.clickable:hover { background:#fff6f2; border-left-color:var(--rust); }
+.card.highlight.clickable:hover { background:#fff8d0; }
+
+.card .name { font-family:'Playfair Display',serif; font-size:1rem; font-weight:600; color:var(--ink); line-height:1.25; }
+.card.highlight .name { color:var(--rust); }
+.card .dates { font-size:.8rem; color:var(--ink-faded); margin-top:3px; font-style:italic; }
+.card .place { font-size:.75rem; color:var(--ink-ghost); margin-top:2px; line-height:1.35; }
+.card .note { font-size:.74rem; color:var(--rust-mid); margin-top:4px; font-style:italic; line-height:1.4; }
+.card .src {
+  display:block; font-size:.7rem; color:var(--rust-mid); margin-top:5px;
+  text-decoration:none; border-top:1px solid var(--border-lt); padding-top:4px;
+}
+.card .src:hover { text-decoration:underline; }
+.card .toggle-btn {
+  display:inline-block; margin-top:6px; font-size:.76rem; color:var(--rust-lt);
+  font-style:normal; cursor:pointer; border:1.5px solid var(--rust-lt);
+  padding:2px 9px; background:transparent;
+  font-family:'EB Garamond',serif; transition:background .12s;
+}
+.card .toggle-btn:hover { background:rgba(140,40,0,0.08); }
+
+/* ── BADGES ── */
+.badge {
+  display:inline-block; font-size:.63rem; letter-spacing:.07em;
+  text-transform:uppercase; padding:1px 5px;
+  margin-top:4px; margin-right:3px;
+  border:1.5px solid; font-style:normal; font-weight:500;
+}
+.b-ireland { color:var(--forest);   border-color:var(--forest);   background:rgba(26,92,34,0.08); }
+.b-maine   { color:var(--maine-c);  border-color:var(--maine-c);  background:rgba(140,48,16,0.08); }
+.b-wisc    { color:var(--wisc-c);   border-color:var(--wisc-c);   background:rgba(122,86,0,0.08); }
+.b-illinois{ color:var(--illinois); border-color:var(--illinois); background:rgba(82,32,122,0.09); }
+
+/* ── CONNECTORS ── */
+.v-line { width:2px; background:var(--line); margin:0 auto; position:relative; z-index:1; }
+.gen-divider {
+  display:flex; align-items:center; gap:.7rem;
+  max-width:700px; margin:.4rem auto;
+  position:relative; z-index:2;
+}
+.gen-divider .dline { flex:1; height:1px; background:var(--border-lt); }
+.gen-divider .diamond { width:10px; height:10px; background:var(--gold); transform:rotate(45deg); flex-shrink:0; }
+
+/* ── SIBLINGS PANEL ── */
+.siblings-wrap { position:relative; z-index:2; max-width:660px; width:100%; margin:0 auto; }
+.siblings-toggle {
+  display:flex; align-items:center; justify-content:space-between;
+  background:var(--teal-bg); border:1.5px solid var(--teal);
+  border-left:4px solid var(--teal); padding:.55rem .9rem;
+  cursor:pointer; font-size:.82rem; color:var(--teal);
+  font-family:'Playfair Display',serif; font-style:italic;
+  transition:background .15s; user-select:none;
+}
+.siblings-toggle:hover { background:#d4edf4; }
+.siblings-toggle .arrow { font-size:.78rem; font-style:normal; margin-left:.5rem; }
+.siblings-list {
+  display:none; background:var(--paper);
+  border:1.5px solid var(--teal); border-top:none;
+  border-left:4px solid var(--teal);
+  padding:.6rem 1rem .7rem;
+}
+.siblings-list.open { display:block; }
+.siblings-list .sib-header {
+  font-size:.72rem; color:var(--ink-ghost); font-style:italic;
+  margin-bottom:.4rem; padding-bottom:.3rem;
+  border-bottom:1.5px solid var(--border-lt);
+}
+.siblings-list ul { list-style:none; }
+.siblings-list li {
+  display:flex; align-items:baseline; gap:.4rem;
+  padding:.28rem 0; border-bottom:1px solid var(--border-lt);
+  font-size:.83rem; line-height:1.4; flex-wrap:wrap;
+}
+.siblings-list li:last-child { border-bottom:none; }
+.sib-name  { font-family:'Playfair Display',serif; font-weight:600; color:var(--ink-mid); }
+.sib-dates { font-style:italic; color:var(--ink-ghost); font-size:.77rem; }
+.sib-note  { font-style:italic; color:var(--rust-mid); font-size:.73rem; }
+.siblings-list a { font-size:.67rem; color:var(--rust-mid); text-decoration:none; }
+.siblings-list a:hover { text-decoration:underline; }
+
+/* ── GENERATION VII SECTION ── */
+.gen7-section { max-width:700px; margin:0 auto; position:relative; z-index:2; }
+.gen7-header {
+  font-family:'Playfair Display',serif; font-size:1.05rem; font-weight:600;
+  color:var(--paper); background:var(--rust); border:2px solid var(--rust);
+  padding:.6rem 1.1rem; text-align:center; letter-spacing:.04em;
+}
+.gen7-intro {
+  background:var(--paper-alt); border:1.5px solid var(--border); border-top:none;
+  padding:.6rem 1rem; font-size:.82rem; color:var(--ink-faded);
+  font-style:italic; text-align:center; margin-bottom:.8rem;
+}
+
+/* ── FAMILY BLOCK ── */
+.family-block {
+  background:var(--paper); border:2px solid var(--border);
+  border-left:5px solid var(--rust-mid);
+  margin-bottom:1rem; overflow:hidden;
+}
+.family-block.deceased-block { border-left:5px solid var(--ink-ghost); }
+
+.family-header {
+  display:flex; align-items:center; justify-content:space-between;
+  padding:.7rem 1rem .65rem; cursor:pointer;
+  transition:background .15s; user-select:none; gap:.5rem;
+}
+.family-header:hover { background:var(--paper-alt); }
+.family-header-left { flex:1; min-width:0; }
+.fh-name  { font-family:'Playfair Display',serif; font-size:1rem; font-weight:600; color:var(--ink); line-height:1.2; }
+.fh-dates { font-size:.78rem; color:var(--ink-faded); font-style:italic; margin-top:2px; }
+.fh-toggle {
+  font-size:.75rem; color:var(--rust-lt); border:1.5px solid var(--rust-lt);
+  padding:2px 8px; white-space:nowrap; font-family:'EB Garamond',serif;
+}
+
+/* ── FAMILY BODY ── */
+.family-body { display:none; border-top:1.5px solid var(--border-lt); }
+.family-body.open { display:block; }
+
+.spouse-row {
+  padding:.5rem 1rem .45rem; background:#f6fdf6;
+  border-bottom:1px solid var(--border-lt);
+  font-size:.82rem; color:var(--ink-mid);
+  display:flex; align-items:baseline; gap:.4rem; flex-wrap:wrap;
+}
+.spouse-label   { font-size:.68rem; text-transform:uppercase; letter-spacing:.07em; color:var(--forest); font-weight:500; }
+.spouse-name    { font-family:'Playfair Display',serif; font-weight:600; color:var(--forest-lt); }
+.spouse-dates   { font-style:italic; color:var(--ink-ghost); font-size:.77rem; }
+.spouse-married { font-style:italic; color:var(--ink-faded); font-size:.77rem; }
+.spouse-died    { font-style:italic; color:var(--rust-mid); font-size:.77rem; }
+
+.children-list { padding:.5rem 1rem .7rem; }
+.children-list-header {
+  font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; color:var(--ink-ghost);
+  margin-bottom:.4rem; padding-bottom:.3rem; border-bottom:1px solid var(--border-lt);
+}
+
+.child-entry { margin-bottom:.55rem; padding-bottom:.55rem; border-bottom:1px dashed var(--border-lt); }
+.child-entry:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+.child-name  { font-family:'Playfair Display',serif; font-size:.9rem; font-weight:600; color:var(--ink-mid); }
+.child-entry.deceased-child .child-name { color:var(--ink-ghost); }
+.child-dates { font-size:.76rem; font-style:italic; color:var(--ink-faded); margin-left:.3rem; }
+.child-died  { font-size:.76rem; font-style:italic; color:var(--rust-mid); margin-left:.3rem; }
+.child-spouse { font-size:.76rem; color:var(--forest); font-style:italic; display:block; margin-top:1px; padding-left:.5rem; }
+
+.grandchildren { margin-top:.3rem; padding-left:1rem; border-left:2px solid var(--border-lt); }
+.gc-entry { font-size:.78rem; color:var(--ink-mid); padding:.18rem 0; display:flex; gap:.4rem; align-items:baseline; flex-wrap:wrap; }
+.gc-name  { font-family:'Playfair Display',serif; font-weight:600; }
+.gc-dates { font-style:italic; color:var(--ink-ghost); font-size:.72rem; }
+.gc-note  { font-style:italic; color:var(--forest); font-size:.7rem; }
+
+.no-data { font-size:.8rem; font-style:italic; color:var(--ink-ghost); padding:.4rem 0; }
+
+/* ── HISTORICAL NOTE ── */
+.hist-note {
+  max-width:700px; margin:2.5rem auto 0;
+  padding:1rem 1.4rem; background:rgba(140,40,0,0.07);
+  border-left:5px solid var(--rust-mid);
+  font-size:.88rem; color:var(--ink-mid); font-style:italic; line-height:1.7;
+}
+.hist-note strong { font-style:normal; color:var(--rust); }
+.hist-note p + p { margin-top:.8rem; }
+
+/* ── LEGEND ── */
+.legend {
+  max-width:700px; margin:1.8rem auto 0;
+  padding:1.1rem 1.4rem; background:var(--paper);
+  border:2px solid var(--border); font-size:.82rem; color:var(--ink-faded);
+}
+.legend h3 { font-family:'Playfair Display',serif; font-size:.95rem; color:var(--ink-mid); margin-bottom:.6rem; font-weight:600; }
+.legend-grid { display:flex; flex-wrap:wrap; gap:.5rem 1.8rem; }
+.legend-item { display:flex; align-items:center; gap:7px; }
+.sw { width:18px; height:18px; border:2px solid var(--border); flex-shrink:0; }
+.sw.gold   { border-left:5px solid var(--gold);    border-top:3px solid var(--gold);    background:var(--gold-bg); }
+.sw.rust   { border-left:5px solid var(--rust-mid); }
+.sw.forest { border-left:4px solid var(--forest);  background:#f1faf2; }
+.sw.teal   { border-left:4px solid var(--teal);    background:var(--teal-bg); }
+.legend p  { margin-top:.7rem; font-size:.76rem; font-style:italic; color:var(--ink-ghost); }
+</style>
+
+<!-- ═══════════════════════════════════ HEADER ═══════════════════════════════════ -->
+<header>
+  <span class="corner tl">✦</span><span class="corner tr">✦</span>
+  <span class="corner bl">✦</span><span class="corner br">✦</span>
+  <div class="eyebrow">A Record of Our Family</div>
+  <span class="ornament">— ✦ —</span>
+  <h1>The Wilkinson Family</h1>
+  <p class="subtitle">From Rathlin Island, Ireland &mdash; to America</p>
+  <span class="ornament">— ✦ —</span>
+  <p class="source-note">
+    Descended from the McQuilkin family of Rathlin Island, County Antrim, Ireland, c.1766.<br>
+    Historical records from the <a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/" target="_blank">Rathlin Island Directory</a>.
+    Family data compiled by the Wilkinson family, 2024–2025.
+  </p>
+</header>
+
+<div class="how-to">
+  Follow the <strong>direct paternal line</strong> downward, opening each generation.
+  Click <strong>▼ Show siblings</strong> to see brothers &amp; sisters at each level.
+  Generation VII at the bottom shows the full family of John Francis &amp; Helen Wilkinson — click any name to expand.
+</div>
+
+<!-- ═══════════════════════════════════ SPINE ═══════════════════════════════════ -->
+<div class="spine">
+
+<!-- ──────────── GEN I ──────────── -->
+<div class="gen-block">
+  <div class="gen-label">Generation I &mdash; Rathlin Island, Ireland</div>
+  <div class="couple">
+    <div class="card root"
+      title="Patrick McQuilkin — born before 1766, Rathlin Island, County Antrim, Ireland. Patriarch of the family. McQuilkin is the Gaelic form of the name; Wilkinson is its English equivalent — both trace to the same root.">
+      <div class="name">Patrick McQuilkin</div>
+      <div class="dates">b. before 1766 &nbsp;&middot;&nbsp; d. unknown</div>
+      <div class="place">Rathlin Island, County Antrim</div>
+      <span class="badge b-ireland">Ireland</span>
+      <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I753&tree=010" target="_blank">↗ View source</a>
+    </div>
+    <div class="m-join"><span class="sym">∞</span>m. bef.<br>1785</div>
+    <div class="card spouse"
+      title="Christiana McQuilkin — born before 1767, Rathlin Island. Died 10 June 1856 at Ballycarry, Rathlin Island, aged over 89 years.">
+      <div class="name">Christiana McQuilkin</div>
+      <div class="dates">b. bef. 1767 &nbsp;&middot;&nbsp; d. 10 Jun 1856</div>
+      <div class="place">Ballycarry, Rathlin Island</div>
+      <span class="badge b-ireland">Ireland</span>
+      <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I754&tree=010" target="_blank">↗ View source</a>
+    </div>
+  </div>
+</div>
+
+<div class="gen-divider"><div class="dline"></div><div class="diamond"></div><div class="dline"></div></div>
+<div class="v-line" style="height:18px;"></div>
+
+<!-- ──────────── GEN II ──────────── -->
+<div class="gen-block">
+  <div class="gen-label">Generation II &mdash; Emigrated to America via Canada</div>
+  <div class="couple">
+    <div class="card line clickable" id="card-johnc" onclick="togglePanel('panel-johnc',this)"
+      title="John C. Wilkinson — born 1786, Rathlin Island. Died 1867, Trescott, Washington County, Maine, aged 81. Married Margaret McCurdy c.1816 on Rathlin Island. In 1859 he placed a newspaper advert in Boston searching for his son Daniel, giving his address as St. Stephen, New Brunswick, Canada — confirming the family's route via the Canadian Maritimes.">
+      <div class="name">John C. Wilkinson</div>
+      <div class="dates">b. 1786 &nbsp;&middot;&nbsp; d. 1867 (age 81)</div>
+      <div class="place">Rathlin Island &rarr; Trescott, Maine</div>
+      <span class="badge b-ireland">Ireland</span><span class="badge b-maine">Maine</span>
+      <div class="note">Wilkinson is the English form of McQuilkin.</div>
+      <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I750&tree=010" target="_blank">↗ View source</a>
+      <button class="toggle-btn">▼ Show children</button>
+    </div>
+    <div class="m-join"><span class="sym">∞</span>m. c.1816<br>Rathlin Is.</div>
+    <div class="card spouse"
+      title="Margaret McCurdy — born c.1796, Rathlin Island. Died 21 February 1881, Lubec, Washington County, Maine, aged 85.">
+      <div class="name">Margaret McCurdy</div>
+      <div class="dates">b. c.1796 &nbsp;&middot;&nbsp; d. 21 Feb 1881</div>
+      <div class="place">Rathlin Island &rarr; Lubec, Maine</div>
+      <span class="badge b-ireland">Ireland</span><span class="badge b-maine">Maine</span>
+      <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I751&tree=010" target="_blank">↗ View source</a>
+    </div>
+  </div>
+</div>
+
+<div id="panel-johnc" style="display:none;width:100%;">
+  <div class="v-line" style="height:14px;"></div>
+  <div class="siblings-wrap">
+    <div class="siblings-toggle" onclick="toggleSib('sibs-johnc',this)">
+      <span>Brothers &amp; sisters of Daniel Edward Wilkinson &nbsp;(7 others)</span>
+      <span class="arrow">▼ Show siblings</span>
+    </div>
+    <div class="siblings-list" id="sibs-johnc">
+      <div class="sib-header">All 8 children of John C. Wilkinson &amp; Margaret McCurdy — Generation III</div>
+      <ul>
+        <li><span class="sib-name">Catherine Wilkinson</span><span class="sib-dates">1817–1877, Trescott, Maine</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I731&tree=010" target="_blank">↗</a></li>
+        <li><span class="sib-name">Patrick Wilkinson</span><span class="sib-dates">c.1820–1858, Trescott, Maine</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I756&tree=010" target="_blank">↗</a></li>
+        <li><span class="sib-name">Jane Wilkinson</span><span class="sib-dates">c.1821–1892, Lubec, Maine</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I741&tree=010" target="_blank">↗</a></li>
+        <li><span class="sib-name">Mary Wilkinson</span><span class="sib-dates">2 Feb 1825–26 Mar 1898, Pembroke, Maine</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I4551&tree=010" target="_blank">↗</a></li>
+        <li><span class="sib-name">Daniel Edward Wilkinson</span><span class="sib-dates">20 May 1828–6 Jun 1907</span><span class="sib-note">&nbsp;← paternal line continues below</span></li>
+        <li><span class="sib-name">John W. McQuilkin</span><span class="sib-dates">c.1833–4 May 1894, Lubec, Maine</span><span class="sib-note">&nbsp;Retained McQuilkin surname</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I749&tree=010" target="_blank">↗</a></li>
+        <li><span class="sib-name">Archibald Wilkinson</span><span class="sib-dates">c.1835–31 Jan 1915, South Portland, Maine</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I758&tree=010" target="_blank">↗</a></li>
+        <li><span class="sib-name">James McQuilkin</span><span class="sib-dates">c.1837–unknown, Rathlin Island</span><span class="sib-note">&nbsp;Retained McQuilkin surname</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I759&tree=010" target="_blank">↗</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="v-line" style="height:14px;"></div>
+
+  <!-- ──────────── GEN III ──────────── -->
+  <div class="gen-block">
+    <div class="gen-label">Generation III &mdash; Maine to Wisconsin</div>
+    <div class="couple">
+      <div class="card line clickable" id="card-daniel" onclick="togglePanel('panel-daniel',this)"
+        title="Daniel Edward Wilkinson — born 20 May 1828, Rathlin Island. Died 6 June 1907, Oconomowoc, Waukesha County, Wisconsin, aged 79. Married Ann McCurdy on 21 June 1857 in Boston.">
+        <div class="name">Daniel Edward Wilkinson</div>
+        <div class="dates">20 May 1828 &nbsp;&middot;&nbsp; 6 Jun 1907 (age 79)</div>
+        <div class="place">Rathlin Island &rarr; Oconomowoc, Wisconsin</div>
+        <span class="badge b-ireland">Ireland</span><span class="badge b-wisc">Wisconsin</span>
+        <div class="note">His father searched for him via Boston newspaper, 1859.</div>
+        <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I757&tree=010" target="_blank">↗ View source</a>
+        <button class="toggle-btn">▼ Show children</button>
+      </div>
+      <div class="m-join"><span class="sym">∞</span>m. 21 Jun<br>1857, Boston</div>
+      <div class="card spouse"
+        title="Ann McCurdy — born 1834, Kinramer, Rathlin Island, County Antrim. Died 7 January 1889, Oconomowoc, Wisconsin, aged 55.">
+        <div class="name">Ann McCurdy</div>
+        <div class="dates">b. 1834 &nbsp;&middot;&nbsp; d. 7 Jan 1889</div>
+        <div class="place">Kinramer, Rathlin Island &rarr; Wisconsin</div>
+        <span class="badge b-ireland">Ireland</span><span class="badge b-wisc">Wisconsin</span>
+        <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I760&tree=010" target="_blank">↗ View source</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="panel-daniel" style="display:none;width:100%;">
+    <div class="v-line" style="height:14px;"></div>
+    <div class="siblings-wrap">
+      <div class="siblings-toggle" onclick="toggleSib('sibs-daniel',this)">
+        <span>Brothers &amp; sisters of Dr. Patrick James Wilkinson &nbsp;(7 others)</span>
+        <span class="arrow">▼ Show siblings</span>
+      </div>
+      <div class="siblings-list" id="sibs-daniel">
+        <div class="sib-header">All 8 children of Daniel Edward Wilkinson &amp; Ann McCurdy — Generation IV</div>
+        <ul>
+          <li><span class="sib-name">John Archibald Wilkinson</span><span class="sib-dates">17 Jul 1859–10 Apr 1926, Wisconsin</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I1089&tree=010" target="_blank">↗</a></li>
+          <li><span class="sib-name">Mary Elizabeth "Liz" Wilkinson</span><span class="sib-dates">7 Mar 1861–9 Oct 1930, Wisconsin</span><span class="sib-note">&nbsp;m. John Edward Connery</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I1090&tree=010" target="_blank">↗</a></li>
+          <li><span class="sib-name">Annie Wilkinson</span><span class="sib-dates">1862–12 Apr 1955, Wisconsin (age 93)</span><span class="sib-note">&nbsp;m. Edward Higgins 1890</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I1093&tree=010" target="_blank">↗</a></li>
+          <li><span class="sib-name">Dr. Patrick James Wilkinson</span><span class="sib-dates">15 Jan 1863–12 Mar 1956</span><span class="sib-note">&nbsp;← paternal line continues below</span></li>
+          <li><span class="sib-name">Michael Robert Wilkinson</span><span class="sib-dates">29 Sep 1864–15 Mar 1953, Wisconsin</span><span class="sib-note">&nbsp;m. Josephine Lingemann 1894</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I1092&tree=010" target="_blank">↗</a></li>
+          <li><span class="sib-name">Morgan J. Wilkinson</span><span class="sib-dates">c.1868–unknown, Maine</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I10290&tree=010" target="_blank">↗</a></li>
+          <li><span class="sib-name">Margaret Johanna Wilkinson</span><span class="sib-dates">Jul 1868–1919, Wisconsin</span><span class="sib-note">&nbsp;m. Joseph Bennett 1891</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I1094&tree=010" target="_blank">↗</a></li>
+          <li><span class="sib-name">Catherine "Kit" Wilkinson</span><span class="sib-dates">Feb 1870–1917, Wisconsin</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I1095&tree=010" target="_blank">↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="v-line" style="height:14px;"></div>
+
+    <!-- ──────────── GEN IV ──────────── -->
+    <div class="gen-block">
+      <div class="gen-label">Generation IV &mdash; Wisconsin</div>
+      <div class="couple">
+        <div class="card line clickable" id="card-drpat" onclick="togglePanel('panel-drpat',this)"
+          title="Dr. Patrick James Wilkinson — born 15 January 1863, Lubec, Washington County, Maine. Died 12 March 1956, Waukesha County, Wisconsin, aged 93. Veterinary surgeon. Married Lillian Margaret Vockel on 8 October 1890 in Wisconsin.">
+          <div class="name">Dr. Patrick James Wilkinson</div>
+          <div class="dates">15 Jan 1863 &nbsp;&middot;&nbsp; 12 Mar 1956 (age 93)</div>
+          <div class="place">Lubec, Maine &rarr; Oconomowoc, Wisconsin</div>
+          <span class="badge b-maine">Maine</span><span class="badge b-wisc">Wisconsin</span>
+          <div class="note">Veterinary surgeon.</div>
+          <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I1091&tree=010" target="_blank">↗ View source</a>
+          <button class="toggle-btn">▼ Show children</button>
+        </div>
+        <div class="m-join"><span class="sym">∞</span>m. 8 Oct<br>1890, Wisconsin</div>
+        <div class="card spouse"
+          title="Lillian Margaret Vockel — born 26 November 1868, Milwaukee County, Wisconsin. Died 17 February 1941, Oconomowoc, Waukesha County, Wisconsin, aged 72.">
+          <div class="name">Lillian Margaret Vockel</div>
+          <div class="dates">26 Nov 1868 &nbsp;&middot;&nbsp; 17 Feb 1941</div>
+          <div class="place">Milwaukee County, Wisconsin</div>
+          <span class="badge b-wisc">Wisconsin</span>
+          <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I1102&tree=010" target="_blank">↗ View source</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="panel-drpat" style="display:none;width:100%;">
+      <div class="v-line" style="height:14px;"></div>
+      <div class="siblings-wrap">
+        <div class="siblings-toggle" onclick="toggleSib('sibs-drpat',this)">
+          <span>Brothers &amp; sisters of Raymond Patrick Wilkinson &nbsp;(8 others)</span>
+          <span class="arrow">▼ Show siblings</span>
+        </div>
+        <div class="siblings-list" id="sibs-drpat">
+          <div class="sib-header">All 9 children of Dr. Patrick James Wilkinson &amp; Lillian Vockel — Generation V</div>
+          <ul>
+            <li><span class="sib-name">Raymond Patrick Wilkinson</span><span class="sib-dates">9 Nov 1892–27 Jan 1973, Illinois</span><span class="sib-note">&nbsp;← paternal line continues below</span></li>
+            <li><span class="sib-name">John Emmet Wilkinson</span><span class="sib-dates">4 May 1895–29 Jun 1983, Wisconsin</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I5427&tree=010" target="_blank">↗</a></li>
+            <li><span class="sib-name">James Wilkinson</span><span class="sib-dates">20 Sep 1897–unknown, Wisconsin</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I9104&tree=010" target="_blank">↗</a></li>
+            <li><span class="sib-name">Joseph Daniel Wilkinson</span><span class="sib-dates">20 Sep 1897–23 May 1976, Oconomowoc</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I4326&tree=010" target="_blank">↗</a></li>
+            <li><span class="sib-name">Robert Charles Wilkinson</span><span class="sib-dates">23 Jul 1900–30 May 1974, Michigan</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I8792&tree=010" target="_blank">↗</a></li>
+            <li><span class="sib-name">Margaret Mary Wilkinson</span><span class="sib-dates">30 Oct 1902–14 Jan 1989, Oconomowoc</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I8793&tree=010" target="_blank">↗</a></li>
+            <li><span class="sib-name">Francis James Wilkinson</span><span class="sib-dates">29 Jan 1905–Feb 1954, Wisconsin</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I8794&tree=010" target="_blank">↗</a></li>
+            <li><span class="sib-name">Sr. Catherine Marcella Wilkinson</span><span class="sib-dates">12 Apr 1906–2 Feb 2007 (age 100)</span><span class="sib-note">&nbsp;Became a religious sister</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I8795&tree=010" target="_blank">↗</a></li>
+            <li><span class="sib-name">Thomas Theodore Wilkinson</span><span class="sib-dates">11 Oct 1908–30 Jan 1994, Wisconsin</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I4323&tree=010" target="_blank">↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="v-line" style="height:14px;"></div>
+
+      <!-- ──────────── GEN V ──────────── -->
+      <div class="gen-block">
+        <div class="gen-label">Generation V &mdash; Wisconsin to Illinois</div>
+        <div class="couple">
+          <div class="card line clickable" id="card-raymond" onclick="togglePanel('panel-raymond',this)"
+            title="Raymond Patrick Wilkinson — born 9 November 1892, Chicago, Cook County, Illinois. Died 27 January 1973, Des Plaines, Cook County, Illinois, aged 80. Buried Elmhurst, DuPage County, Illinois.">
+            <div class="name">Raymond Patrick Wilkinson</div>
+            <div class="dates">9 Nov 1892 &nbsp;&middot;&nbsp; 27 Jan 1973 (age 80)</div>
+            <div class="place">Chicago &rarr; Des Plaines, Illinois</div>
+            <span class="badge b-illinois">Illinois</span>
+            <div class="note">Buried Elmhurst, Illinois.</div>
+            <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I5426&tree=010" target="_blank">↗ View source</a>
+            <button class="toggle-btn">▼ Show children</button>
+          </div>
+          <div class="m-join"><span class="sym">∞</span>m. Illinois</div>
+          <div class="card spouse"
+            title="Dorothy Marguerite Oram — born 19 August 1895, Chicago, Cook County, Illinois. Died 11 May 1985, Park Ridge, Cook County, Illinois, aged 89.">
+            <div class="name">Dorothy Marguerite Oram</div>
+            <div class="dates">19 Aug 1895 &nbsp;&middot;&nbsp; 11 May 1985</div>
+            <div class="place">Chicago &rarr; Park Ridge, Illinois</div>
+            <span class="badge b-illinois">Illinois</span>
+            <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I10921&tree=010" target="_blank">↗ View source</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-raymond" style="display:none;width:100%;">
+        <div class="v-line" style="height:14px;"></div>
+        <div class="siblings-wrap">
+          <div class="siblings-toggle" onclick="toggleSib('sibs-raymond',this)">
+            <span>Brothers &amp; sisters of John Francis Wilkinson &nbsp;(3 others)</span>
+            <span class="arrow">▼ Show siblings</span>
+          </div>
+          <div class="siblings-list" id="sibs-raymond">
+            <div class="sib-header">All 4 children of Raymond Patrick Wilkinson &amp; Dorothy Oram — Generation VI</div>
+            <ul>
+              <li><span class="sib-name">Dorothy Marguerite Wilkinson</span><span class="sib-dates">28 Jul 1921–4 Nov 2007, Schaumburg, Illinois</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I10922&tree=010" target="_blank">↗</a></li>
+              <li><span class="sib-name">Raymond J. Wilkinson</span><span class="sib-dates">24 Apr 1923–2017 (age 93)</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I10923&tree=010" target="_blank">↗</a></li>
+              <li><span class="sib-name">Robert Charles Wilkinson</span><span class="sib-dates">23 Jan 1925–25 Dec 2004, Arlington Heights, Illinois</span><a href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I10924&tree=010" target="_blank">↗</a></li>
+              <li><span class="sib-name">John Francis Wilkinson</span><span class="sib-dates">29 Dec 1926–11 May 1967 (age 40)</span><span class="sib-note">&nbsp;← paternal line continues below</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="v-line" style="height:14px;"></div>
+
+        <!-- ──────────── GEN VI ──────────── -->
+        <div class="gen-block">
+          <div class="gen-label">Generation VI &mdash; Illinois</div>
+          <div class="couple">
+            <div class="card highlight clickable" id="card-johnfrancis" onclick="togglePanel('panel-johnfrancis',this)"
+              title="John Francis Wilkinson — born 29 December 1926, Illinois. Died 11 May 1967 at 1617 Taft Ave., Berkeley, Illinois, aged 40. Married Helen Mae Koath on 06 October 1951 at St. Thomas Aquinas Church, 5112 W. Washington Blvd, Chicago, IL.">
+              <div class="name">John Francis Wilkinson</div>
+              <div class="dates">29 Dec 1926 &nbsp;&middot;&nbsp; 11 May 1967 (age 40)</div>
+              <div class="place">1617 Taft Ave., Berkeley, Illinois</div>
+              <span class="badge b-illinois">Illinois</span>
+              <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I10925&tree=010" target="_blank">↗ View source</a>
+              <button class="toggle-btn">▼ Show children</button>
+            </div>
+            <div class="m-join"><span class="sym">∞</span>m. 06 Oct<br>1951, Chicago</div>
+            <div class="card spouse"
+              title="Helen Mae Koath — born 06 September 1928, Lutheran Memorial Hospital, Chicago, IL. Died 30 April 2014, Pinellas Park, FL. Cause of death: Carcinoma Cancer of the Bladder.">
+              <div class="name">Helen Mae Koath</div>
+              <div class="dates">06 Sep 1928 &nbsp;&middot;&nbsp; 30 Apr 2014</div>
+              <div class="place">Chicago, IL &rarr; Pinellas Park, FL</div>
+              <span class="badge b-illinois">Illinois</span>
+              <a class="src" href="https://afkeogh.co.uk/RathlinIsland/TNG_Rathlin_New/getperson.php?personID=I501378&tree=010" target="_blank">↗ View source</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-johnfrancis" style="display:none;width:100%;">
+          <div class="v-line" style="height:14px;"></div>
+          <!-- Gen VII rendered from FAMILY data -->
+          <div class="gen7-section">
+            <div class="gen7-header">Generation VII — Family of John Francis Wilkinson &amp; Helen Mae Koath</div>
+            <div class="gen7-intro">Click any name below to expand their family</div>
+            <div id="family-blocks"></div>
+          </div>
+        </div>
+
+      </div><!-- end panel-raymond -->
+    </div><!-- end panel-drpat -->
+  </div><!-- end panel-daniel -->
+</div><!-- end panel-johnc -->
+
+</div><!-- end spine -->
+
+<!-- ═══ HISTORICAL NOTE ═══ -->
+<div class="hist-note">
+  <p><strong>On the family name:</strong> McQuilkin is the Gaelic Irish form (from <em>Mac Uilcín</em>) and Wilkinson its English equivalent — both trace to the same ancestral root. When John C. Wilkinson emigrated, he used the English form. Some of his children retained the McQuilkin spelling.</p>
+  <p><strong>The Canadian connection:</strong> In 1859, John C. Wilkinson placed a newspaper advert in Boston searching for his son Daniel, giving his own address as <em>St. Stephen, New Brunswick</em> — confirming the family's passage via the Canadian Maritimes, the cheaper and more common route for Ulster Irish emigrants.</p>
+  <p><strong>Wisconsin to Illinois:</strong> Daniel's family settled in Oconomowoc, Wisconsin in the 1860s. His son Dr. Patrick James Wilkinson became a veterinary surgeon there. Raymond Patrick Wilkinson later moved to Chicago, Illinois, where the family has been rooted ever since.</p>
+</div>
+
+<!-- ═══ LEGEND ═══ -->
+<div class="legend">
+  <h3>How to read this tree</h3>
+  <div class="legend-grid">
+    <div class="legend-item"><div class="sw gold"></div> Founding ancestor or direct line highlight</div>
+    <div class="legend-item"><div class="sw rust"></div> Direct paternal line</div>
+    <div class="legend-item"><div class="sw forest"></div> Spouse (married into the family)</div>
+    <div class="legend-item"><div class="sw teal"></div> Siblings list (click to expand)</div>
+    <div class="legend-item"><span class="badge b-ireland">Ireland</span> Rathlin Island</div>
+    <div class="legend-item"><span class="badge b-maine">Maine</span> Maine</div>
+    <div class="legend-item"><span class="badge b-wisc">Wisconsin</span> Wisconsin</div>
+    <div class="legend-item"><span class="badge b-illinois">Illinois</span> Illinois</div>
+  </div>
+  <p>Paternal line Generations I–VI shown as a spine. Generation VII is rendered from the FAMILY data section at the top of this file. To add or update any family details, open the file in a text editor, scroll to the FAMILY section at the top, and follow the instructions in the comments.</p>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     JAVASCRIPT — TOGGLE FUNCTIONS & DATA RENDERER
+═══════════════════════════════════════════════════════ -->
+<script>
+
+function togglePanel(id, cardEl) {
+  const panel = document.getElementById(id);
+  if (!panel) return;
+  const btn = cardEl.querySelector('.toggle-btn');
+  const opening = panel.style.display === 'none';
+  panel.style.display = opening ? 'block' : 'none';
+  if (btn) btn.textContent = opening ? '▲ Hide children' : '▼ Show children';
+}
+
+function toggleSib(id, el) {
+  const list = document.getElementById(id);
+  if (!list) return;
+  const arrow = el.querySelector('.arrow');
+  const opening = !list.classList.contains('open');
+  list.classList.toggle('open', opening);
+  if (arrow) arrow.textContent = opening ? '▲ Hide siblings' : '▼ Show siblings';
+}
+
+function toggleFamily(bodyId, headerEl) {
+  const body = document.getElementById(bodyId);
+  if (!body) return;
+  const btn = headerEl.querySelector('.fh-toggle');
+  const opening = !body.classList.contains('open');
+  body.classList.toggle('open', opening);
+  if (btn) btn.textContent = opening ? '▲ Collapse' : '▼ Expand';
+}
+
+function renderFamilyBlocks() {
+  const container = document.getElementById('family-blocks');
+  if (!container || !FAMILY || !FAMILY.gen6) return;
+
+  FAMILY.gen6.forEach(person => {
+    const bodyId = 'fbb-' + person.id;
+    const isDeceased = person.died && person.died !== '';
+    let blockClass = 'family-block' + (isDeceased ? ' deceased-block' : '');
+
+    // dates line under name
+    let datesStr = '';
+    if (person.born) datesStr += 'b. ' + person.born;
+    if (person.birthPlace) datesStr += ', ' + person.birthPlace;
+    if (person.died) datesStr += ' &ndash; d. ' + person.died;
+    if (!datesStr && person.birthPlace) datesStr = person.birthPlace;
+
+    // spouses
+    let spouseHTML = '';
+    (person.spouses || []).forEach(sp => {
+      let spParts = [];
+      if (sp.born) spParts.push('b. ' + sp.born);
+      if (sp.birthPlace) spParts.push(sp.birthPlace);
+      if (sp.died) spParts.push('d. ' + sp.died + (sp.deathPlace ? ', ' + sp.deathPlace : ''));
+      let mParts = [];
+      if (sp.married) mParts.push('m. ' + sp.married);
+      if (sp.marriedPlace) mParts.push(sp.marriedPlace);
+      spouseHTML += `<div class="spouse-row">
+        <span class="spouse-label">married</span>
+        <span class="spouse-name">${sp.name}</span>
+        ${spParts.length ? '<span class="spouse-dates">' + spParts.join(', ') + '</span>' : ''}
+        ${mParts.length  ? '<span class="spouse-married">' + mParts.join(', ')  + '</span>' : ''}
+      </div>`;
+    });
+
+    // children + grandchildren
+    let childrenHTML = '';
+    if (person.children && person.children.length > 0) {
+      let items = '';
+      person.children.forEach(child => {
+        const childDead = child.died && child.died !== '';
+        let cdParts = [];
+        if (child.born) cdParts.push('b. ' + child.born);
+        if (child.birthPlace) cdParts.push(child.birthPlace);
+        if (child.died) cdParts.push('d. ' + child.died);
+
+        let gcHTML = '';
+        if (child.kids && child.kids.length > 0) {
+          const gcItems = child.kids.map(gc => {
+            let gcParts = [];
+            if (gc.born) gcParts.push(gc.born);
+            if (gc.birthPlace) gcParts.push(gc.birthPlace);
+            if (gc.died) gcParts.push('d. ' + gc.died);
+            return `<div class="gc-entry">
+              <span class="gc-name">${gc.name}</span>
+              ${gcParts.length ? '<span class="gc-dates">' + gcParts.join(', ') + '</span>' : ''}
+              ${gc.spouseNote ? '<span class="gc-note">' + gc.spouseNote + '</span>' : ''}
+            </div>`;
+          }).join('');
+          gcHTML = `<div class="grandchildren">${gcItems}</div>`;
+        }
+
+        items += `<div class="child-entry ${childDead ? 'deceased-child' : ''}">
+          <span class="child-name">${child.name}</span>
+          ${cdParts.length ? '<span class="child-dates">' + cdParts.join(', ') + '</span>' : ''}
+          ${child.spouse ? '<span class="child-spouse">m. ' + child.spouse + '</span>' : ''}
+          ${gcHTML}
+        </div>`;
+      });
+      childrenHTML = `<div class="children-list">
+        <div class="children-list-header">Children &amp; grandchildren</div>
+        ${items}
+      </div>`;
+    } else {
+      childrenHTML = `<div class="children-list">
+        <p class="no-data">No family details recorded yet. To add information, open this file in a text editor and find the entry for <strong>${person.name}</strong> in the FAMILY data section near the top.</p>
+      </div>`;
+    }
+
+    const html = `
+      <div class="${blockClass}">
+        <div class="family-header" onclick="toggleFamily('${bodyId}', this)">
+          <div class="family-header-left">
+            <div class="fh-name">${person.name}</div>
+            ${datesStr ? '<div class="fh-dates">' + datesStr + '</div>' : ''}
+          </div>
+          <span class="fh-toggle">▼ Expand</span>
+        </div>
+        <div class="family-body" id="${bodyId}">
+          ${spouseHTML}
+          ${childrenHTML}
+        </div>
+      </div>`;
+
+    container.insertAdjacentHTML('beforeend', html);
+  });
+}
+
+document.addEventListener('DOMContentLoaded', renderFamilyBlocks);
+</script>
+</body>
+</html>
